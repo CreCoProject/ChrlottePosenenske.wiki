@@ -15,9 +15,31 @@ But mainly you can:
 * Customize the Style of this Modules
 So what it is can best been explored by using the Program
 
-Charlotte Posenenske
-Processing
-Virtual Ateliers
+### Charlotte Posenenske
+https://en.wikipedia.org/wiki/Charlotte_Posenenske
+
+https://www.artsy.net/article/artsy-editorial-charlotte-posenenske-made-radically-accessible-minimalist-sculpture
+
+https://www.hatjecantz.de/charlotte-posenenske-2270-1.html
+
+https://www.artatberlin.com/en/cca-berlin-shows-charlotte-posenenske-with-vierkantrohre-serie-d/
+
+http://www.mottodistribution.com/shop/publishers/distanz/charlotte-posenenske-1930-1985-the-early-works.html
+
+### Processing
+https://processing.org/
+
+https://processing.org/reference/
+
+https://en.wikipedia.org/wiki/Processing
+
+https://web.archive.org/web/20110421204824/http://www.crcpress.com/ecommerce_product/product_detail.jsf?isbn=9781568817163
+
+https://www.oreilly.com/library/view/programming-interactivity/9780596800598/
+
+### Virtual Ateliers
+
+
 Drawing Programms
 Strips and Raster Graphics
 Industrial Paradigms
