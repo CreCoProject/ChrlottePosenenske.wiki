@@ -22,7 +22,7 @@ Is a Program which creates so called Strips
                the Interaction with the User
                and so the Social Circumstances of the Work
 
-## The Posenenske Game:
+## [[The Posenenske Game | The Posenenske Game ]]:
  This is a Game dedicated to go through
                A simple Environment and modify this Environment
                It is a second special tribute to the Interaction
