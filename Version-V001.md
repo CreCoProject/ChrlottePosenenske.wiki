@@ -115,5 +115,23 @@ https://www.moma.org/learn/moma_learning/andre-masson-automatic-drawing/
 https://www.tate.org.uk/art/art-terms/a/automatism
 
 ### Automatic Drawing Programs
+https://www.autodraw.com/
 
-AI in Art 
+https://experiments.withgoogle.com/autodraw
+
+https://www.quora.com/Do-you-know-an-automatic-drawing-software-whiteboard-speedwriting
+
+https://www.creativebloq.com/advice/the-best-software-for-digital-artists
+
+https://synthetik.com/
+
+### AI in Art 
+https://en.wikipedia.org/wiki/Artificial_intelligence_art
+
+https://en.wikipedia.org/wiki/Generative_art
+
+https://en.wikipedia.org/wiki/List_of_artificial_intelligence_artists
+
+https://www.nytimes.com/2022/09/02/technology/ai-artificial-intelligence-artists.html
+
+https://medium.com/mlearning-ai/5-ai-art-generators-you-should-know-about-ed1591cee3b9
