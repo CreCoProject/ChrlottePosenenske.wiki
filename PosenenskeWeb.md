@@ -18,3 +18,15 @@ In the Idea of Posenenske the Movement of Creation should
 become an Interaction between the Artist the Exhibitor ( or
 better the Interpret of the Work ) and the Customer - or User.
 This should bring the Social Experience of all of them together.  
+
+Charlotte Posenenske
+Grids in Art
+Interactive Art
+Interpretations of Interactive Art
+Art in his Social Cirumstances
+Construction of Interactive Art
+Construction of Computer Art
+Art Works as Tolls for Interction
+Art Works as Tools in Social Interactive
+The Exhibitor as Part of the Work
+The Audience as Part of the Work
