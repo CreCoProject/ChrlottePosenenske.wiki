@@ -8,16 +8,22 @@ So here you will find Art Programs which create multiple individual
 Art in here style.
 
 Here are the Programs:
-Version V001: Is a Program which creates so called Strips
+
+Version V001: 
+Is a Program which creates so called Strips
               and Raster Graphics. This style of Work
               is special a tribute to the Industrial 
               Production Paradigm
-PosenenskeWeb: This is a Program which lets the User
+
+PosenenskeWeb:
+ This is a Program which lets the User
                Play with a so called Posenenske Web.
                This Program is a special tribute to
                the Interaction with the User
                and so the Social Circumstances of the Work
-The Posenenske Game: This is a Game dedicated to go through
+
+The Posenenske Game:
+ This is a Game dedicated to go through
                A simple Environment and modify this Environment
                It is a second special tribute to the Interaction
                with the Watcher
