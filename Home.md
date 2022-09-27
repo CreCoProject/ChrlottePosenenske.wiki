@@ -15,7 +15,7 @@ Is a Program which creates so called Strips
               is special a tribute to the Industrial 
               Production Paradigm
 
-## PosenenskeWeb:
+## [[PosenenskeWeb | PosenenskeWeb ]]:
  This is a Program which lets the User
                Play with a so called Posenenske Web.
                This Program is a special tribute to
