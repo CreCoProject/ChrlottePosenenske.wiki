@@ -116,5 +116,13 @@ https://www.peterlang.com/series/cisra
 
 https://reflectiveinteraction.ensadlab.fr/practicable/
 
-The Exhibitor as Part of the Work
-The Audience as Part of the Work
+### The Audience as Part of the Work
+https://en.wikipedia.org/wiki/Audience
+
+https://web.archive.org/web/20160830232111/http://archive.pressthink.org/2006/06/27/ppl_frmr.html
+
+https://www.moma.org/learn/moma_learning/themes/media-and-performance-art/participation-and-audience-involvement/
+
+https://www.sessions.edu/notes-on-design/audience-participation/
+
+https://thehoya.com/eye-of-the-beholder/
