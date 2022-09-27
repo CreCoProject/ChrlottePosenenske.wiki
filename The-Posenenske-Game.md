@@ -11,4 +11,12 @@ And can manipulate this little Environment.
 So I wish the user some fun with this
 minimalism Game.
 
+Charlotte Posenenske
+UpBGE
+Why the new UpBGE
+Artistically Environments
+Games as a Kind of Art
+Art as a Kind of Game
+Minimalism Art
+Minimalism Games 
 
