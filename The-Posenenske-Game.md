@@ -65,7 +65,36 @@ https://time.com/collection-post/4038820/chris-melissinos-are-video-games-art/
 
 https://www.forbes.com/sites/berlinschoolofcreativeleadership/2015/10/13/an-argument-that-video-games-are-indeed-high-art/?sh=1142b90b7b3c
 
-Art as a Kind of Game
-Minimalism Art
-Minimalism Games 
+### Art as a Kind of Game
+https://www.musicalexpert.org/what-are-the-different-types-of-art-games.htm
 
+https://www.jstor.org/stable/1578705
+
+https://www.gamedesigning.org/career/game-artist/
+
+https://www.game-factory.net/styles-and-concepts-of-game-art/
+
+https://kirkcenter.org/reviews/what-kind-of-art-is-the-videogame/
+
+### Minimalism Art
+
+https://en.wikipedia.org/wiki/Minimalism_(visual_arts)
+
+https://www.tate.org.uk/archivejourneys/reisehtml/mov_minimalism.htm
+
+https://www.moma.org/collection/
+
+https://magazine.artland.com/minimalism/
+
+https://theartling.com/en/artzine/famous-minimalist-art/
+
+### Minimalism Games 
+https://www.theminimalists.com/game/
+
+https://armorgames.com/category/minimalism-games
+
+https://store.steampowered.com/app/585690/Minimalism/
+
+https://www.kongregate.com/minimalism-games
+
+https://www.gamingscan.com/best-minimalist-games/
